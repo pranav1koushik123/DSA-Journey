@@ -16,7 +16,7 @@ for m in range(1,n):
     for d in range(n-m-1,0,-1):
         print(chr(a+d-1),end=" ")
     print()
-    
+     
 #---Output
 """
         A

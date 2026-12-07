@@ -8,3 +8,6 @@ def product_of_number(n):
     return product
 n=int(input("Enter the Numver to get the product.."))
 print(product_of_number(n))
+
+#--Time complexity = O(log n)
+#--Because n is breaked down like n=n//10

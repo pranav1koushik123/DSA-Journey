@@ -18,7 +18,7 @@ print(prime_check(n))
 #--------------------optimal Approach--------------#
 def prime_chcek(n):
     flag=0
-    for i in range(2,int(n**(0.5))):
+    for i in range(2,int(n**(0.5))+1):
         if n%i == 0 :
             flag=1
             break
@@ -28,5 +28,7 @@ def prime_chcek(n):
         return "Prime Number"
 n=65
 print(prime_chcek(n))
-#--Time Complexity is O(log n )
+#--Time Complexity is O(sqrt(n) )
+#----because the the sqrt is a Mathamatical Notation---#
+
 

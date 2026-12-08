@@ -12,6 +12,7 @@ def sieve(n):
 
 n=30
 print(sieve(n))
+
 #--Instrestingly got understood and rembered the logic of tables like every time it increaments it original number 
 #--and the p value should start from p*p because the numbers less than p*p are already marked as 0 so no need to check
 #--Intially we make prime[0]=0 and prime[1]=0
@@ -19,3 +20,5 @@ print(sieve(n))
 
 #--And at last we print the all the true value which are not marked. 
 #--And those numbers are called prime numbers..--#
+#----------------------Time complexiyt is : O(n log log n)--
+#--Listen to Dojo class.--#

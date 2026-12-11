@@ -19,4 +19,5 @@ at first a=0 and b=1 and then c=a+b
 a become b and c becomes b 
 assignment is done from right to left when it is with vairables
 like a=b a value is replace d with the b value..
+
 """

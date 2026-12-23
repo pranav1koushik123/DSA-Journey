@@ -48,8 +48,44 @@ print(matrix_zeroes(matrix))
 #--Time complexity is O(m*n) reduce from O(m*n(m+n)) stopped doing unwanted traversal..--#
 #--Space Complexity is O(m+n) extra space because we are 1d arrays for rows and cols to mark while traversing=--#
 
-
 #---Optimal Approach --#
 def matrix_zeroes(matrix):
-    
-matrix = [[1,1,1],[1,0,1],[1,1,1]]
+    rows=len(matrix)
+    cols=len(matrix[0])
+    first_row=False
+    first_col=False
+    #--Check First row for Zeroes--#
+    for i in range(cols):
+        if matrix[0][i]==0:
+            first_row=True
+    #--Check First cols for Zeroes--#
+    for j in range(rows):
+        if matrix[0][j]==0:
+            first_col=0
+
+    #--Mark the rows and column..--#
+    for i in range(1,rows):
+        for j in range(1,cols):
+            if matrix[i][j] == 0 :
+                matrix[i][0]=0
+                matrix[0][j]=0
+    #--Mark the marked position row and columns
+    for i in range(1,rows):
+        for j in range(1,cols):
+            if matrix[i][0]==0 or  matrix[0][j]==0 :
+                matrix[i][j]=0
+    #--Handle the First Row
+    if first_row:
+        for i in range(cols):
+            matrix[0][j]=0
+    if first_col:
+        for j in range(rows):
+            matrix[i][0]=0
+    return matrix
+
+matrix=[[1,1,1],[1,0,1],[1,1,1]]
+print(matrix_zeroes(matrix))
+
+#---Time complexity is O(m*n)--#
+#---Space Complexity is O(1) because here we are not using any extra space..
+

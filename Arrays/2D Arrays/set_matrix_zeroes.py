@@ -73,7 +73,7 @@ def matrix_zeroes(matrix):
     for i in range(1,rows):
         for j in range(1,cols):
             if matrix[i][0]==0 or  matrix[0][j]==0 :
-                matrix[i][j]=0
+                matrix[i][j]=0 #--Current Position---#
     #--Handle the First Row
     if first_row:
         for i in range(cols):
@@ -88,4 +88,8 @@ print(matrix_zeroes(matrix))
 
 #---Time complexity is O(m*n)--#
 #---Space Complexity is O(1) because here we are not using any extra space..
+#---First we traver the First and Frist colum of the matrix
+#---Then we traverse the matrix and mark the column and row with zeroes at the beginning and we do it to inner matrix
+#--Then we change the marked entire row and column in to zeroes..--#
+#--Then we check the first row and first column then make it zero..--#
 

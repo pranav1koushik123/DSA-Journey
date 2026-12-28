@@ -24,3 +24,5 @@ nums=[1,2,3,4]
 print(nextpermutation(nums))
 #--Time complextiy is O(n)
 #--Space Complexity is O(1)
+#---Found the Logic by finding the patterns in different example..
+#---Try differnent examples and find the common pattern..--#

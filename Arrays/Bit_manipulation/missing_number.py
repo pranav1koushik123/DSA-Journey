@@ -35,3 +35,23 @@ def missing_number(nums):
             
 nums=[3,0,1]
 print(missing_number(nums))
+#--Time complexity is O(n log n ) More thaN o(n)
+#--Space Complexity is O(1) --No extra space is used..---3
+
+#--3.Approach ⭐⭐⭐(Bit Manipulation)--3
+#--XOR operation--#
+def missing_number(nums):
+    xor = 0
+    n=len(nums)
+    xor2=0
+    for i in range(n+1):
+        xor ^= i
+    for i in range(n):
+        xor2 ^= nums[i]
+    return xor^xor2 
+nums=[3,0,1]
+print(missing_number(nums))
+#--Time Complexity is O(n) Traversing the entire array here--#
+#--Space Complexity is O(1) No extra space is we have used..---#
+
+#--⭐⭐-Learn The bitmanipulation things like XOR,NOT,AND,LEFT SHIFT,RIGHT SHIFT,Use cases and all techniques of it..--#
